@@ -1,0 +1,20 @@
+# Afnan Mohamed
+
+> Professional portfolio of Afnan Mohamed, Managing Partner at Savvy for Management Consultancy Services L.L.C. in Cairo, Egypt.
+
+This site summarizes Afnan Mohamed's professional experience, education, areas of legal interest, and public professional updates. Company information and milestones refer to Savvy MCS and should not be read as claims of personal regulatory authorisation.
+
+## Pages
+
+- [Home](https://afnan-mohamed.vercel.app/): Professional introduction and overview.
+- [About](https://afnan-mohamed.vercel.app/about/): Background and working principles.
+- [Practice](https://afnan-mohamed.vercel.app/practice/): Areas of work and legal interests.
+- [Experience](https://afnan-mohamed.vercel.app/experience/): Career history and company context.
+- [Education](https://afnan-mohamed.vercel.app/education/): Academic background and continued learning.
+- [Perspectives](https://afnan-mohamed.vercel.app/journal/): Public company updates and professional context.
+- [Contact](https://afnan-mohamed.vercel.app/contact/): Contact channels for Savvy MCS and professional links.
+
+## External links
+
+- [Savvy MCS](https://www.savvymcs.com/)
+- [LinkedIn](https://www.linkedin.com/in/afnan-mohamed-60732a184/)
